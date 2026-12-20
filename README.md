@@ -14,6 +14,9 @@
 [![Email](https://shieldcn.dev/badge/jason@cloveai.app-0D0A2C?style=for-the-badge&logo=maildotru&logoColor=B8E22B)](mailto:jason@cloveai.app)
 [![Instagram](https://shieldcn.dev/badge/@jsn__kj-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/jsn_kj)
 [![WCA](https://shieldcn.dev/badge/WCA-2024KUSU01-FFC300?style=for-the-badge&logo=rubiks&logoColor=0D0A2C)](https://www.worldcubeassociation.org/persons/2024KUSU01)
+[![claudesetup](https://shieldcn.dev/group/github/JasonPieterK/claudesetup/stars+github/JasonPieterK/claudesetup/license+github/JasonPieterK/claudesetup/last-commit.svg?variant=branded&size=xs)](https://github.com/JasonPieterK/claudesetup)
+[![clove-ai stars](https://shieldcn.dev/github/stars/JasonPieterK/clove-ai.svg)](https://github.com/JasonPieterK/clove-ai)
+[![Pingr stars](https://shieldcn.dev/github/stars/JasonPieterK/Pingr.svg)](https://github.com/JasonPieterK/Pingr)
 
 </div>
 
