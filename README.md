@@ -10,10 +10,10 @@
 
 > **"I build what I can't find."**
 
-[![Website](https://img.shields.io/badge/thefounderof.cloveai.app-B8E22B?style=for-the-badge&logo=googlechrome&logoColor=0D0A2C)](https://thefounderof.cloveai.app)
-[![Email](https://img.shields.io/badge/jason@cloveai.app-0D0A2C?style=for-the-badge&logo=maildotru&logoColor=B8E22B)](mailto:jason@cloveai.app)
-[![Instagram](https://img.shields.io/badge/@jsn__kj-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/jsn_kj)
-[![WCA](https://img.shields.io/badge/WCA-2024KUSU01-FFC300?style=for-the-badge&logo=rubiks&logoColor=0D0A2C)](https://www.worldcubeassociation.org/persons/2024KUSU01)
+[![Website](https://shieldcn.dev/badge/thefounderof.cloveai.app-B8E22B?style=for-the-badge&logo=googlechrome&logoColor=0D0A2C)](https://thefounderof.cloveai.app)
+[![Email](https://shieldcn.dev/badge/jason@cloveai.app-0D0A2C?style=for-the-badge&logo=maildotru&logoColor=B8E22B)](mailto:jason@cloveai.app)
+[![Instagram](https://shieldcn.dev/badge/@jsn__kj-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/jsn_kj)
+[![WCA](https://shieldcn.dev/badge/WCA-2024KUSU01-FFC300?style=for-the-badge&logo=rubiks&logoColor=0D0A2C)](https://www.worldcubeassociation.org/persons/2024KUSU01)
 
 </div>
 
@@ -63,7 +63,7 @@ These days I code with **AI agents**: I take an idea, direct the agents until it
 - <img src="assets/icons/eye.svg" width="18" height="18" alt="" /> **Nothing hidden:** every AI action is an ordinary row you can see and undo.
 - <img src="assets/icons/infinity.svg" width="18" height="18" alt="" /> **Unlimited:** no meters, no tiers, no model picker. One subscription, bought in the Android app.
 
-![Live](https://img.shields.io/badge/status-live-B8E22B?style=flat-square) ![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs) ![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Live](https://shieldcn.dev/badge/status-live-B8E22B?style=flat-square) ![Next.js](https://shieldcn.dev/badge/Next.js-000?style=flat-square&logo=nextdotjs) ![Expo](https://shieldcn.dev/badge/Expo-000020?style=flat-square&logo=expo) ![TypeScript](https://shieldcn.dev/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![MySQL](https://shieldcn.dev/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 <img src="assets/icons/arrow-right.svg" width="18" height="18" alt="" /> [cloveai.app](https://www.cloveai.app)
 
@@ -95,17 +95,17 @@ Both are still my personal records. For now. See my results on [WCA](https://www
 
 ## <img src="assets/icons/wrench.svg" width="24" height="24" alt="" /> My toolbox
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-0AE448?style=for-the-badge&logo=greensock&logoColor=black)
+![TypeScript](https://shieldcn.dev/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Next.js](https://shieldcn.dev/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://shieldcn.dev/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://shieldcn.dev/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
+![Rust](https://shieldcn.dev/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Tauri](https://shieldcn.dev/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=white)
+![Java](https://shieldcn.dev/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![MySQL](https://shieldcn.dev/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://shieldcn.dev/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Tailwind CSS](https://shieldcn.dev/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![GSAP](https://shieldcn.dev/badge/GSAP-0AE448?style=for-the-badge&logo=greensock&logoColor=black)
 
 | Skill | What it means |
 |---|---|
